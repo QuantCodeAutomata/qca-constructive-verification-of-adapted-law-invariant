@@ -1,0 +1,11 @@
+config,p,same_terminal_law,same_adapted_law,R0_X,R0_Y,gap_R0,separation_found
+exp_AVaR_N3,0.1,True,False,0.1,0.19999999999999996,-0.09999999999999995,True
+exp_AVaR_N3,0.25,True,False,0.25,0.5,-0.25,True
+exp_AVaR_N3,0.5,True,False,0.5,1.0,-0.5,True
+exp_AVaR_N3,0.75,True,False,0.75,1.0,-0.25,True
+exp_AVaR_N3,0.9,True,False,0.9,1.0,-0.09999999999999998,True
+AVaR_wc_N3,0.1,True,False,0.14285714285714282,1.0,-0.8571428571428572,True
+AVaR_wc_N3,0.25,True,False,0.35714285714285715,1.0,-0.6428571428571428,True
+AVaR_wc_N3,0.5,True,False,0.7142857142857143,1.0,-0.2857142857142857,True
+AVaR_wc_N3,0.75,True,False,1.0,1.0,0.0,False
+AVaR_wc_N3,0.9,True,False,1.0,1.0000000000000002,-2.220446049250313e-16,False

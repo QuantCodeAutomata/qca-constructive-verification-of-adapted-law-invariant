@@ -1,0 +1,15 @@
+family_name,family,TL_invariant,time_consistent,convex,positive_hom,coherent,relevant,max_TL_gap,conv_residual,ph_residual
+entropic(g=-5.0),entropic,True,True,False,False,False,True,0.0,1.2756105333916272,-0.27701948941711807
+entropic(g=-1.0),entropic,True,True,False,False,False,True,0.0,0.5910782336122191,-0.7697971172459537
+entropic(g=-0.25),entropic,True,True,False,False,False,True,0.0,0.15854692063981446,-0.30279441892953174
+entropic(g=0.0),entropic,True,True,True,True,True,True,0.0,0.0,0.0
+entropic(g=0.25),entropic,True,True,True,False,False,True,0.0,-0.15093143413434196,0.25726238863316775
+entropic(g=1.0),entropic,True,True,True,False,False,True,0.0,-0.5025680946732929,0.5678659582768564
+entropic(g=5.0),entropic,True,True,True,False,False,True,0.0,-0.964591075403326,0.2743620595892371
+entropic(g=inf),entropic,True,True,True,True,True,True,0.0,-1.0,0.0
+AVaR_hom(a=0.3),avar_hom,True,True,True,True,True,True,0.0,-0.48979591836734715,0.0
+AVaR_hom(a=0.5),avar_hom,True,True,True,True,True,True,0.0,-1.0,0.0
+AVaR_hom(a=0.7),avar_hom,True,True,True,True,True,True,0.0,-1.0,0.0
+exp_then_AVaR0.5,mixed,False,True,True,True,True,True,0.5,-0.375,0.0
+AVaR0.5_then_exp,mixed,False,True,True,True,True,True,0.5,-0.875,0.0
+Kusuoka_hom,kusuoka,True,True,True,True,True,True,0.0,-0.7653061224489797,0.0

@@ -1,0 +1,16 @@
+tree,N,family,param,time_consistency_max_res,normalization_max_res,cash_additivity_max_res,monotonicity_max_viol,adapted_law_inv_max_gap,identity_Ft_meas_max_err,TC_pass,norm_pass,CA_pass,mono_pass,AL_pass,ID_pass
+binary_N3,3,expectation,{},0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N3,3,entropic,{'gamma': 2.0},0.0,0.0,2.220446049250313e-16,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N3,3,avar,{'alpha': 0.5},0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N3,3,worst_case,{},0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N3,3,kusuoka,"{'M_t': [{'alphas': [0.0, 0.5], 'weights': [0.5, 0.5]}, {'alphas': [0.3, 0.7], 'weights': [0.5, 0.5]}, {'alphas': [0.0, 0.3, 0.7], 'weights': [0.3, 0.4, 0.3]}]}",0.0,0.0,4.440892098500626e-16,0.0,0.0,0.0,True,True,True,True,True,True
+ternary_N3,3,expectation,{},0.0,0.0,5.551115123125783e-16,0.0,1.6653345369377348e-16,8.881784197001252e-16,True,True,True,True,True,True
+ternary_N3,3,entropic,{'gamma': 2.0},0.0,0.0,1.1102230246251565e-16,0.0,0.0,0.0,True,True,True,True,True,True
+ternary_N3,3,avar,{'alpha': 0.5},0.0,0.0,8.881784197001252e-16,0.0,0.0,0.0,True,True,True,True,True,True
+ternary_N3,3,worst_case,{},0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+ternary_N3,3,kusuoka,"{'M_t': [{'alphas': [0.0, 0.5], 'weights': [0.5, 0.5]}, {'alphas': [0.3, 0.7], 'weights': [0.5, 0.5]}, {'alphas': [0.0, 0.3, 0.7], 'weights': [0.3, 0.4, 0.3]}]}",0.0,0.0,4.440892098500626e-16,0.0,0.0,8.881784197001252e-16,True,True,True,True,True,True
+binary_N4,4,expectation,{},0.0,0.0,2.220446049250313e-16,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N4,4,entropic,{'gamma': 2.0},0.0,0.0,2.220446049250313e-16,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N4,4,avar,{'alpha': 0.5},0.0,0.0,4.440892098500626e-16,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N4,4,worst_case,{},0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+binary_N4,4,kusuoka,"{'M_t': [{'alphas': [0.0, 0.5], 'weights': [0.5, 0.5]}, {'alphas': [0.3, 0.7], 'weights': [0.5, 0.5]}, {'alphas': [0.0, 0.3, 0.7], 'weights': [0.3, 0.4, 0.3]}]}",0.0,0.0,8.881784197001252e-16,0.0,0.0,8.881784197001252e-16,True,True,True,True,True,True
